@@ -1,0 +1,369 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fc;
+    color: #20243a;
+    line-height: 1.6;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #252b55;
+}
+
+.logo-icon {
+    color: #7965e8;
+    margin-right: 7px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #62677d;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #7965e8;
+}
+
+/* Hero Section */
+
+.hero {
+    text-align: center;
+    padding: 85px 20px 65px;
+}
+
+.tag {
+    display: inline-block;
+    background: #eeebff;
+    color: #7058dc;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 25px 0 18px;
+    color: #252b55;
+}
+
+.hero h1 span {
+    color: #7965e8;
+}
+
+.hero p {
+    color: #777d91;
+    max-width: 550px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* Analyzer Section */
+
+.analyzer-section {
+    padding: 30px 20px 80px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    color: #252b55;
+}
+
+.section-heading p {
+    color: #85899a;
+    margin-top: 8px;
+}
+
+.analyzer-card {
+    background: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px rgba(30, 35, 80, 0.06);
+}
+
+.form-group {
+    margin-bottom: 28px;
+}
+
+.form-group > label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #303653;
+}
+
+/* Upload Box */
+
+.upload-box {
+    border: 2px dashed #c9c2f5;
+    border-radius: 14px;
+    padding: 35px 20px;
+    text-align: center;
+    background: #faf9ff;
+}
+
+.upload-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.upload-box h3 {
+    color: #303653;
+    margin-bottom: 5px;
+}
+
+.upload-box p {
+    color: #9094a5;
+    font-size: 13px;
+}
+
+#resume-file {
+    display: none;
+}
+
+.upload-button {
+    display: inline-block;
+    background: #7965e8;
+    color: white !important;
+    padding: 10px 24px;
+    border-radius: 8px;
+    margin: 18px 0 12px;
+    cursor: pointer;
+}
+
+.upload-button:hover {
+    background: #6651d4;
+}
+
+#file-name {
+    font-size: 13px;
+    color: #555b72;
+}
+
+/* Job Description */
+
+textarea {
+    width: 100%;
+    min-height: 170px;
+    padding: 16px;
+    border: 1px solid #dedfea;
+    border-radius: 10px;
+    resize: vertical;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+textarea:focus {
+    border-color: #7965e8;
+}
+
+/* Analyze Button */
+
+#analyze-button {
+    width: 100%;
+    border: none;
+    background: #7965e8;
+    color: white;
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#analyze-button:hover {
+    background: #6651d4;
+    transform: translateY(-2px);
+}
+
+#analyze-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#status-message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Results Section */
+
+.results-section {
+    padding: 60px 20px;
+    min-height: 100px;
+}
+
+#results-container {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* How It Works */
+
+.how-section {
+    padding: 70px 9%;
+    text-align: center;
+    background: white;
+}
+
+.how-section h2 {
+    font-size: 30px;
+    color: #252b55;
+    margin-bottom: 35px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.step-card {
+    background: #faf9ff;
+    padding: 30px 20px;
+    border-radius: 14px;
+    text-align: left;
+}
+
+.step-card span {
+    color: #7965e8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.step-card h3 {
+    margin: 15px 0 8px;
+    color: #303653;
+}
+
+.step-card p {
+    color: #85899a;
+    font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+    background: #252b55;
+    color: #d8d9e7;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .analyzer-card {
+        padding: 25px 18px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+}
+
+/* Analysis Results Cards */
+
+.result-card {
+    background: white;
+    padding: 28px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(30, 35, 80, 0.05);
+    border: 1px solid #eeeef5;
+}
+
+.result-card h3 {
+    color: #252b55;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.result-card p {
+    color: #777d91;
+    margin-top: 10px;
+}
+
+.result-card ul {
+    padding-left: 22px;
+}
+
+.result-card li {
+    color: #62677d;
+    margin-bottom: 10px;
+}
+
+.score {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #eeebff;
+    color: #7965e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 20px auto;
+    border: 7px solid #dcd5ff;
+}
+
+.result-card:first-child {
+    text-align: center;
+}
+
